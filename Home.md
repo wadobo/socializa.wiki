@@ -1,2 +1,2 @@
 * Casos de uso
-* [Editor](#editor)
+* [Editor](#Editor)
