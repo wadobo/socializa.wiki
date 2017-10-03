@@ -1,3 +1,14 @@
+Antes de ver todo, comentar un ejemplo para que se entienda todo lo que está puesto.
+
+ModelExample:
+
+    - field1  # commentary or description
+    - field2 [choices, ...]
+    - field3 (description, ManyToMany/OneToOne/OneToMany to ModelX)
+
+    relations_with_others_models [owner_games, member_games]
+    -- Model function
+
 Django User:
 
 Player(User):
