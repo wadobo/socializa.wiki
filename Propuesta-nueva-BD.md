@@ -1,6 +1,7 @@
 Django User:
 
 Player(User):
+
     - user
     - position
     - player_type
@@ -13,7 +14,8 @@ Player(User):
     -- is_member(game)
     -- is_owner(game)
 
-Meeting (conexiones entre jugadores)
+Meeting (conexiones entre jugadores):
+
     - player1
     - player2
     - status [seen, step1, step2, waiting, connected]
@@ -23,6 +25,7 @@ Meeting (conexiones entre jugadores)
     -- get_meetings(game)
 
 Clues:
+
     - name
     - desc
     - solution
@@ -35,6 +38,7 @@ Clues:
     -- get_clues(game)
 
 Preferences:
+
     - name
     - desc
     - vision_distance
@@ -42,6 +46,7 @@ Preferences:
     - auto_assign_clue
 
 Game:
+
     - start_datetime # Si no se añade fecha de inicio, se pondrá la actual y empezará a estar activo el juego
     - end_datetime  # Si es None, quiere decir que siempre estará activo
     - place  # Si no tiene lugar, el juego será jugable desde cualquier parte (habría que autogenerar pistas en base al jugador)
@@ -60,6 +65,7 @@ Game:
 
 
 OwnerClues (pistas conseguidas por el jugador):
+
     - player (puede ser un player cualquiera)
     - clue
     - game_id (solo por mejorar la búsqueda, ponerlo como index) (tener en cuenta si borramos un
@@ -70,6 +76,7 @@ OwnerClues (pistas conseguidas por el jugador):
     - created
 
 TemplateGame:
+
     - Un sistema de plantillas donde tener juegos predefinidos:
         -- Juego tipo 1
         -- Juego tipo ...
